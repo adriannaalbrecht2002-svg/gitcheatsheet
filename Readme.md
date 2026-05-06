@@ -4,3 +4,6 @@
 1. `git config --global user.email "my@gmail.com"` -configures your email.
 
 1. `git init` - initializes a new git repository
+1. `git add filename` -stages a file in my git repo
+1. `git add -A - stages all the changed files in my repo 
+1. git status - check the staus of my git repository
